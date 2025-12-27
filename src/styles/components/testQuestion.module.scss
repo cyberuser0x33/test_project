@@ -1,0 +1,29 @@
+@use "../base/color.scss" as *;
+
+.question {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.btn{
+    width: 100px;
+    background-color: $accent-100;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+    color: $bg-100;
+    margin: 0 10px;
+}
+
+.wrapper {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}

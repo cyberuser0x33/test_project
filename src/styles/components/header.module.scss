@@ -1,0 +1,7 @@
+@use "../base/color.scss" as *;
+@use "../base/mixins.scss" as *;
+
+
+.header{
+    @include base($text-100, $primary-200);
+}
